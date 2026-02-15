@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Fabric Properties | Textile & Fabric Learning Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/favicon.jpeg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="logo-area">
+    <img src="images/logo.jpeg" alt="Textile Hub Logo" class="logo">
+    Textile & Fabric Learning Hub
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="fabrics.html">Fabric Types</a></li>
+      <li><a href="properties.html" class="active">Properties</a></li>
+      <li><a href="media.html">Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" style="background:url('images/properties-hero.png') center/cover no-repeat;">
+  <div class="hero-overlay">
+    <h1>Fabric Properties</h1>
+    <p>Understanding Comfort, Strength & Performance</p>
+  </div>
+</section>
+
+
+<!-- CONTENT -->
+<section class="content-section">
+
+  <h2 class="section-title fade-in">Property Comparison</h2>
+
+  <div class="fade-in">
+  <table>
+    <tr>
+      <th>Fabric</th>
+      <th>Property 1</th>
+      <th>Property 2</th>
+      <th>Property 3</th>
+    </tr>
+    <tr>
+      <td>Cotton</td>
+      <td>Soft</td>
+      <td>Breathable</td>
+      <td>Absorbent</td>
+    </tr>
+    <tr>
+      <td>Silk</td>
+      <td>Smooth</td>
+      <td>Shiny</td>
+      <td>Lightweight</td>
+    </tr>
+    <tr>
+      <td>Wool</td>
+      <td>Warm</td>
+      <td>Elastic</td>
+      <td>Insulating</td>
+    </tr>
+    <tr>
+      <td>Polyester</td>
+      <td>Durable</td>
+      <td>Wrinkle-resistant</td>
+      <td>Quick-drying</td>
+    </tr>
+    <tr>
+      <td>Nylon</td>
+      <td>Strong</td>
+      <td>Lightweight</td>
+      <td>Water-resistant</td>
+    </tr>
+    <tr>
+      <td>Blended Fabric</td>
+      <td>Durable</td>
+      <td>Comfortable</td>
+      <td>Easy maintenance</td>
+    </tr>
+  </table>
+  </div>
+
+
+  <h2 class="section-title fade-in">Key Features</h2>
+
+  <div class="fade-in">
+  <table>
+    <tr>
+      <th>Fabric</th>
+      <th>Key Features</th>
+    </tr>
+
+    <tr>
+      <td>Cotton</td>
+      <td>
+        <ul>
+          <li>Natural fiber</li>
+          <li>Skin-friendly</li>
+          <li>Good moisture absorption</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Silk</td>
+      <td>
+        <ul>
+          <li>Luxurious appearance</li>
+          <li>Smooth texture</li>
+          <li>Good drape</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Wool</td>
+      <td>
+        <ul>
+          <li>Excellent insulation</li>
+          <li>Retains heat</li>
+          <li>Wrinkle resistant</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Polyester</td>
+      <td>
+        <ul>
+          <li>Long-lasting</li>
+          <li>Resistant to shrinking</li>
+          <li>Low cost</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Nylon</td>
+      <td>
+        <ul>
+          <li>High tensile strength</li>
+          <li>Elastic</li>
+          <li>Resistant to abrasion</li>
+        </ul>
+      </td>
+    </tr>
+
+    <tr>
+      <td>Blended Fabrics</td>
+      <td>
+        <ul>
+          <li>Combines benefits of multiple fibers</li>
+          <li>Improved durability</li>
+          <li>Better comfort</li>
+        </ul>
+      </td>
+    </tr>
+
+  </table>
+  </div>
+
+</section>
+
+
+<footer>
+  © 2026 Textile & Fabric Learning Hub
+</footer>
+
+
+<!-- Scroll Animation -->
+<script>
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOptions = { threshold: 0.2 };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry => {
+      if(!entry.isIntersecting) return;
+      entry.target.classList.add('appear');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,12 @@
+ ------------------------------------------------
+| LOGO | Textile & Fabric Learning Hub           |
+ ------------------------------------------------
+| Home | Fabric Types | Properties | Media | Contact |
+ ------------------------------------------------
+|                                              |
+|              Page Content Area                |
+|   (Tables / Lists / Text / Audio / Video)    |
+|                                              |
+ ------------------------------------------------
+| Footer: © 2026 Textile Learning Hub           |
+ ------------------------------------------------

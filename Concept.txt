@@ -1,0 +1,13 @@
+Concept Note: Textile & Fabric Learning Hub
+
+The Textile & Fabric Learning Hub is a static educational website designed to provide structured information about fabrics used in the fashion and textile industry. The website explains different fabric types, their properties, and uses through tables, lists, and multimedia content.
+
+The website is developed using HTML and CSS, making it lightweight, fast-loading, and easy to understand for beginners. It demonstrates essential HTML concepts such as tables, lists, multimedia embedding, and styling techniques.
+
+The main objective of this website is:
+
+To educate users about fabrics
+
+To demonstrate HTML tags practically
+
+To serve as a reference project for students

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Fabric Types | Textile & Fabric Learning Hub</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="images/favicon.jpeg">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="logo-area">
+    <img src="images/logo.jpeg" alt="Textile Hub Logo" class="logo">
+    Textile & Fabric Learning Hub
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="fabrics.html" class="active">Fabric Types</a></li>
+      <li><a href="properties.html">Properties</a></li>
+      <li><a href="media.html">Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="hero" style="background:url('images/fabricType-hero.png') center/cover no-repeat;">
+  <div class="hero-overlay">
+    <h1>Explore Fabric Types</h1>
+    <p>Understanding Natural, Synthetic & Blended Materials</p>
+  </div>
+</section>
+
+
+<!-- CONTENT SECTION -->
+<section class="content-section">
+
+  <h2 class="section-title fade-in">Fabric Categories</h2>
+
+  <div class="cards">
+
+    <div class="card fade-in">
+      <img src="images/Natural.png" alt="Natural Fabrics">
+      <div style="padding:20px;">
+        <h3>Natural Fabrics</h3>
+        <p>Made from plant and animal sources like cotton, silk, and wool.</p>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <img src="images/synthetic.png" alt="Synthetic Fabrics">
+      <div style="padding:20px;">
+        <h3>Synthetic Fabrics</h3>
+        <p>Man-made fibers such as polyester and nylon created chemically.</p>
+      </div>
+    </div>
+
+    <div class="card fade-in">
+      <img src="images/blended.png" alt="Blended Fabrics">
+      <div style="padding:20px;">
+        <h3>Blended Fabrics</h3>
+        <p>Combination of natural and synthetic fibers for better durability.</p>
+      </div>
+    </div>
+
+  </div>
+
+
+  <!-- TABLE SECTION -->
+  <h2 class="section-title fade-in">Fabric Classification</h2>
+
+  <div class="fade-in">
+  <table>
+    <tr>
+      <th>Fabric</th>
+      <th>Category</th>
+      <th>Source</th>
+    </tr>
+    <tr>
+      <td>Cotton</td>
+      <td>Natural</td>
+      <td>Plant (Cotton fiber)</td>
+    </tr>
+    <tr>
+      <td>Silk</td>
+      <td>Natural</td>
+      <td>Animal (Silkworm)</td>
+    </tr>
+    <tr>
+      <td>Wool</td>
+      <td>Natural</td>
+      <td>Animal (Sheep hair)</td>
+    </tr>
+    <tr>
+      <td>Polyester</td>
+      <td>Synthetic</td>
+      <td>Chemical</td>
+    </tr>
+    <tr>
+      <td>Nylon</td>
+      <td>Synthetic</td>
+      <td>Chemical</td>
+    </tr>
+    <tr>
+      <td>Cotton-Polyester</td>
+      <td>Blended</td>
+      <td>Natural + Synthetic</td>
+    </tr>
+  </table>
+  </div>
+
+
+  <!-- USES -->
+  <h2 class="section-title fade-in">Common Uses</h2>
+
+  <div class="fade-in">
+  <ul style="text-align:left; max-width:700px; margin:auto;">
+    <li><b>Cotton:</b> Daily wear, bedsheets, shirts</li>
+    <li><b>Silk:</b> Sarees, formal wear, scarves</li>
+    <li><b>Wool:</b> Sweaters, coats, winter clothing</li>
+    <li><b>Polyester:</b> Sportswear, jackets</li>
+    <li><b>Nylon:</b> Bags, ropes, raincoats</li>
+    <li><b>Blended Fabrics:</b> Office wear, uniforms</li>
+  </ul>
+  </div>
+
+</section>
+
+
+<footer>
+  © 2026 Textile & Fabric Learning Hub
+</footer>
+
+
+<!-- Scroll Animation Script -->
+<script>
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOptions = {
+    threshold: 0.2
+  };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry => {
+      if(!entry.isIntersecting){
+        return;
+      } else {
+        entry.target.classList.add('appear');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+</script>
+
+</body>
+</html>

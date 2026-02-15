@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Textile & Fabric Learning Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <link rel="icon" href="images/favicon.jpeg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="logo-area">
+    <img src="images/logo.jpeg" class="logo">
+    <span>Textile & Fabric Learning Hub</span>
+  </div>
+
+  <nav>
+    <ul>
+      <li><a class="active">Home</a></li>
+      <li><a href="fabrics.html">Fabric Types</a></li>
+      <li><a href="properties.html">Properties</a></li>
+      <li><a href="media.html">Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-overlay">
+    <h1>Explore the World of Textiles</h1>
+    <p>Learn about fabrics, their properties and real-world applications.</p>
+    <button class="btn">Get Started</button>
+  </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="content-section fade-in">
+  <h2>About Textile & Fabric Learning Hub</h2>
+  <p>
+    Your gateway to understanding natural and synthetic fabrics through
+    structured learning and interactive design.
+  </p>
+
+  <div class="cards">
+    <div class="card">
+      <img src="images/cotton.png">
+      <h3>Natural Fabrics</h3>
+      <p>Discover cotton, silk and wool.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/polyester.png">
+      <h3>Synthetic Fabrics</h3>
+      <p>Learn about polyester and nylon.</p>
+    </div>
+
+    <div class="card">
+      <img src="images/machine.png">
+      <h3>Fabric Production</h3>
+      <p>Understand textile manufacturing.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TABLE SECTION -->
+<section class="content-section fade-in">
+  <h2>Main Fabric Categories</h2>
+  <table>
+    <tr>
+      <th>Category</th>
+      <th>Description</th>
+    </tr>
+    <tr>
+      <td>Natural</td>
+      <td>Made from plants and animals like cotton & silk.</td>
+    </tr>
+    <tr>
+      <td>Synthetic</td>
+      <td>Man-made fibers such as polyester & nylon.</td>
+    </tr>
+  </table>
+</section>
+
+<!-- WHAT YOU WILL LEARN -->
+<section class="content-section fade-in">
+  <h2 class="section-title">What You Will Learn</h2>
+
+  <div class="learn-grid">
+
+    <div class="learn-card">
+      <img src="images/natural-synthetic.png" alt="Natural vs Synthetic">
+      <h3>Natural vs Synthetic</h3>
+      <p>Understand the differences between plant-based and man-made fibers.</p>
+    </div>
+
+    <div class="learn-card">
+      <img src="images/properties-logo.png" alt="Fabric Properties">
+      <h3>Fabric Properties</h3>
+      <p>Explore softness, durability, breathability, and strength.</p>
+    </div>
+
+    <div class="learn-card">
+      <img src="images/dailyUsage.png" alt="Daily Uses">
+      <h3>Daily Uses</h3>
+      <p>Learn how textiles are used in clothing, home décor, and industries.</p>
+    </div>
+
+    <div class="learn-card">
+      <img src="images/webDesign.png" alt="Web Design Basics">
+      <h3>Web Design Basics</h3>
+      <p>See how HTML and CSS structure educational websites.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<footer>
+  © 2026 Textile & Fabric Learning Hub
+</footer>
+
+<script>
+const faders = document.querySelectorAll('.fade-in');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('appear');
+    }
+  });
+});
+
+faders.forEach(fader => observer.observe(fader));
+</script>
+
+</body>
+</html>

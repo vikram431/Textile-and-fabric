@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Contact | Textile & Fabric Learning Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/favicon.jpeg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="logo-area">
+    <img src="images/logo.jpeg" alt="Textile Hub Logo" class="logo">
+    Textile & Fabric Learning Hub
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="fabrics.html">Fabric Types</a></li>
+      <li><a href="properties.html">Properties</a></li>
+      <li><a href="media.html">Media</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" style="background:url('images/contact-hero.png') center/cover no-repeat;">
+  <div class="hero-overlay">
+    <h1>Contact & Departments</h1>
+    <p>Connecting Education with Innovation</p>
+  </div>
+</section>
+
+
+<!-- CONTENT -->
+<section class="content-section">
+
+  <h2 class="section-title fade-in">Department Details</h2>
+
+  <p class="fade-in" style="max-width:800px; margin:auto;">
+    The Textile & Fabric Learning Hub consists of multiple departments that focus
+    on different areas of textile education. Each department offers specialized
+    courses, practical training, and industry exposure to students.
+  </p>
+
+  <!-- Department Table -->
+  <div class="fade-in">
+  <table>
+    <tr>
+      <th>Department</th>
+      <th>Year</th>
+      <th>Students</th>
+      <th>Specialization</th>
+    </tr>
+    <tr>
+      <td>Fashion</td>
+      <td>1st Year</td>
+      <td>60</td>
+      <td>Fashion Design & Styling</td>
+    </tr>
+    <tr>
+      <td>Textile</td>
+      <td>1st Year</td>
+      <td>40</td>
+      <td>Textile Manufacturing</td>
+    </tr>
+    <tr>
+      <td>Fashion</td>
+      <td>2nd Year</td>
+      <td>55</td>
+      <td>Garment Construction</td>
+    </tr>
+    <tr>
+      <td>Textile</td>
+      <td>2nd Year</td>
+      <td>45</td>
+      <td>Fabric Technology</td>
+    </tr>
+  </table>
+  </div>
+
+
+  <!-- Responsibilities -->
+  <h2 class="section-title fade-in">Department Responsibilities</h2>
+
+  <div class="fade-in">
+    <ul style="max-width:700px; margin:auto; text-align:left;">
+      <li>Providing theoretical and practical knowledge of textiles and fabrics</li>
+      <li>Conducting workshops and lab sessions</li>
+      <li>Organizing industry visits and training programs</li>
+      <li>Encouraging research and innovation in textile design</li>
+    </ul>
+  </div>
+
+
+  <!-- Contact Info -->
+  <h2 class="section-title fade-in">Contact Information</h2>
+
+  <div class="contact-box fade-in">
+    <p><strong>Email:</strong> info@textilehub.com</p>
+    <p><strong>Phone:</strong> +91-98765-43210</p>
+    <p><strong>Office Hours:</strong> Monday – Friday (9:00 AM – 4:00 PM)</p>
+  </div>
+
+</section>
+
+
+<footer>
+  © 2026 Textile & Fabric Learning Hub
+</footer>
+
+
+<!-- Scroll Animation -->
+<script>
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOptions = { threshold: 0.2 };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry => {
+      if(!entry.isIntersecting) return;
+      entry.target.classList.add('appear');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+</script>
+
+</body>
+</html>

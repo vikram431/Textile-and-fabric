@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Media | Textile & Fabric Learning Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="images/favicon.jpeg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header class="main-header">
+  <div class="logo-area">
+    <img src="images/logo.jpeg" alt="Textile Hub Logo" class="logo">
+    Textile & Fabric Learning Hub
+  </div>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="fabrics.html">Fabric Types</a></li>
+      <li><a href="properties.html">Properties</a></li>
+      <li><a href="media.html" class="active">Media</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+
+<!-- HERO -->
+<section class="hero" style="background:url('images/media-hero.png') center/cover no-repeat;">
+  <div class="hero-overlay">
+    <h1>Textile Media</h1>
+    <p>Watch & Listen to Learn Better</p>
+  </div>
+</section>
+
+
+<!-- CONTENT -->
+<section class="content-section">
+
+  <!-- <h2 class="section-title fade-in">Audio Learning</h2>
+
+  <div class="media-box fade-in">
+    <audio controls>
+      <source src="audio.mp3" type="audio/mpeg">
+      Your browser does not support the audio element.
+    </audio>
+  </div> -->
+
+
+  <h2 class="section-title fade-in">Video Learning</h2>
+
+  <div class="media-box fade-in">
+    <video controls>
+      <source src="videos/1.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+    <div class="media-box fade-in">
+    <video controls>
+      <source src="videos/2.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+    <div class="media-box fade-in">
+    <video controls>
+      <source src="videos/3.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+      <div class="media-box fade-in">
+    <video controls>
+      <source src="videos/4.mp4" type="video/mp4">
+      Your browser does not support the video tag.
+    </video>
+  </div>
+
+</section>
+
+
+<footer>
+  © 2026 Textile & Fabric Learning Hub
+</footer>
+
+
+<!-- Scroll Animation -->
+<script>
+  const faders = document.querySelectorAll('.fade-in');
+
+  const appearOptions = { threshold: 0.2 };
+
+  const appearOnScroll = new IntersectionObserver(function(entries, observer){
+    entries.forEach(entry => {
+      if(!entry.isIntersecting) return;
+      entry.target.classList.add('appear');
+      observer.unobserve(entry.target);
+    });
+  }, appearOptions);
+
+  faders.forEach(fader => {
+    appearOnScroll.observe(fader);
+  });
+</script>
+
+</body>
+</html>
